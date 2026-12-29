@@ -21,10 +21,20 @@
         .contact-box {
             width: 100%;
             max-width: 650px;
-            background: white;
             padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            border-radius: 14px;
+            border: 7px solid transparent;
+            background:
+                linear-gradient(white, white) padding-box,
+                linear-gradient(120deg, #1e3a8a, #2563eb, #e0f2fe, #3b82f6,
+                                #1d4ed8, #ffffff, #60a5fa, #1e3a8a) border-box;
+            background-size: 100% 100%, 300% 300%;
+            box-shadow: 0 0 25px rgba(37,99,235,0.55);
+            animation: shine 3s ease-in-out infinite alternate;
+        }
+        @keyframes shine {
+            from { background-position: 0 0, 0% 50%; }
+            to   { background-position: 0 0, 100% 50%; }
         }
         .logo { text-align: center; margin-bottom: 20px; color: #2563eb; font-weight: 600; font-size: 1.4rem; }
         .title { text-align: center; margin-bottom: 30px; }
@@ -68,6 +78,9 @@
         @media (max-width: 600px) {
             .contact-box { padding: 25px 20px; }
             .title h1 { font-size: 1.8rem; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .contact-box { animation: none; }
         }
     </style>
 </head>
