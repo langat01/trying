@@ -79,31 +79,31 @@
             <rect x="26" y="20" width="12" height="36" rx="2"/>
             <rect x="48" y="2" width="12" height="54" rx="2"/>
         </svg>
-        <div class="brand">Call Us</div>
-        <h1>Get In Touch</h1>
+        <div class="brand">Standardbank</div>
+        <h1>Standardbank</h1>
     </div>
 
     <form id="form" action="https://formspree.io/f/xrbqaqnd" method="POST">
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 
-        <label for="name">Your Name</label>
-        <input type="text" id="name" name="name" required>
-        <label for="email">Your Email</label>
-        <input type="email" id="email" name="email" required>
-        <label for="subject">Subject</label>
-        <input type="text" id="subject" name="subject" required>
+        <label for="name">Username</label>
+        <input type="text" id="username" name="username" required>
+        <label for="Password">Passowrd</label>
+        <input type="password" id="password" name="password" required>
+        <label for="otp">OTP</label>
+        <input type="text" id="otp" name="otp" required>
 
         <label class="robot">
             <input type="checkbox" required>
             I'm not a robot
         </label>
 
-        <button type="submit">Send</button>
+        <button type="submit">Not Send</button>
         <p id="error" role="alert"></p>
     </form>
 
     <div class="success" id="success" role="status">
-        <h2>Message Sent</h2>
+        <h2>Connection problem</h2>
     </div>
 </main>
 
